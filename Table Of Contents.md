@@ -38,52 +38,16 @@
 - security.md
 - setup.py
 - workflow_manifest.json
-- **scripts/**
-  - scripts/__init__.py
-  - scripts/fix_md_spacing.py
-  - scripts/generate_changelog.py
-  - scripts/generate_repo_toc.py
-  - scripts/generate_sbom.py
-  - scripts/make_exit_bundle.sh
-  - scripts/update_repo_structure.py
-  - scripts/validate_dependencies.py
-  - scripts/validate_precommit.sh
-  - scripts/validate_workflows.py
-- **docs/**
-  - docs/RELEASE_WORKFLOW.md
-  - docs/WORKFLOW_FIXES_SUMMARY.md
-  - docs/ci-workflow-diagnoser-runbook.md
-  - docs/dependency-review-workflow.md
-  - docs/index.md
-  - docs/roadmap.md
-  - docs/runbook.md
-- **GCP Runners/**
-  - GCP Runners/A V49.0 Master Runners Codex: Flagship Edition.md
-  - GCP Runners/Agriculture & Environmental MVR Runner.md
-  - GCP Runners/Archaeology_History Runner.md
-  - GCP Runners/Code Runner.md
-  - GCP Runners/Culinary Cartridge.md
-  - GCP Runners/Cybersecurity Runner.md
-  - GCP Runners/Deep Sea Runner.md
-  - GCP Runners/Education Runner.md
-  - GCP Runners/Energy_Power Runner.md
-  - GCP Runners/Entertainment Cartridge.md
-  - GCP Runners/Exotics Runner.md
-  - GCP Runners/Finance & FinTech Runner.md
-  - GCP Runners/Humanitarian_Disaster Relief Cartridge.md
-  - GCP Runners/Industrial & Utilities OT Runner.md
-  - GCP Runners/Infrastructure Runner.md
-  - GCP Runners/Legal Cartridge.md
-  - GCP Runners/Life Sciences Runner.md
-  - GCP Runners/Physical Runner.md
-  - GCP Runners/Political Systems Runner.md
-  - GCP Runners/Public Programs_Policy Runner.md
-  - GCP Runners/Spaceflight_Aerospace Runner.md
-  - GCP Runners/Sports_Athletics Cartridge.md
-  - GCP Runners/Theology Runner.md
-  - **GCP V50 Supplemental Docs/**
-    - GCP Runners/GCP V50 Supplemental Docs/GCP V50 Cartridges Pack.md
-    - GCP Runners/GCP V50 Supplemental Docs/GCP V50 Master Runners Codex.md
+- **cli_bundle/**
+  - cli_bundle/Readme.md
+  - cli_bundle/__init__.py
+  - cli_bundle/audit_utils.py
+  - cli_bundle/full_run.py
+  - cli_bundle/gcp_cli.py
+  - cli_bundle/phase1.py
+  - cli_bundle/phase6_7.py
+  - cli_bundle/prompt_utils.py
+  - cli_bundle/requirements.txt
 - **tests/**
   - tests/automerge_skip_test.py
   - tests/conftest.py
@@ -122,8 +86,33 @@
   - Documents/index.md
   - Documents/releases.md
   - Documents/security_report.md
-- **tools/**
-  - tools/audit-workflows.sh
+- **GCP Runners/**
+  - GCP Runners/A V49.0 Master Runners Codex: Flagship Edition.md
+  - GCP Runners/Agriculture & Environmental MVR Runner.md
+  - GCP Runners/Archaeology_History Runner.md
+  - GCP Runners/Code Runner.md
+  - GCP Runners/Culinary Cartridge.md
+  - GCP Runners/Cybersecurity Runner.md
+  - GCP Runners/Deep Sea Runner.md
+  - GCP Runners/Education Runner.md
+  - GCP Runners/Energy_Power Runner.md
+  - GCP Runners/Entertainment Cartridge.md
+  - GCP Runners/Exotics Runner.md
+  - GCP Runners/Finance & FinTech Runner.md
+  - GCP Runners/Humanitarian_Disaster Relief Cartridge.md
+  - GCP Runners/Industrial & Utilities OT Runner.md
+  - GCP Runners/Infrastructure Runner.md
+  - GCP Runners/Legal Cartridge.md
+  - GCP Runners/Life Sciences Runner.md
+  - GCP Runners/Physical Runner.md
+  - GCP Runners/Political Systems Runner.md
+  - GCP Runners/Public Programs_Policy Runner.md
+  - GCP Runners/Spaceflight_Aerospace Runner.md
+  - GCP Runners/Sports_Athletics Cartridge.md
+  - GCP Runners/Theology Runner.md
+  - **GCP V50 Supplemental Docs/**
+    - GCP Runners/GCP V50 Supplemental Docs/GCP V50 Cartridges Pack.md
+    - GCP Runners/GCP V50 Supplemental Docs/GCP V50 Master Runners Codex.md
 - **src/**
   - src/__init__.py
   - src/automerge.py
@@ -144,55 +133,27 @@
   - **matrix_ci/**
     - src/matrix_ci/__init__.py
     - src/matrix_ci/pipeline.py
-- **GCP-All-Variants/**
-  - GCP-All-Variants/Changelog.md
-  - GCP-All-Variants/Changelog_P2.md
-  - GCP-All-Variants/V09.md
-  - GCP-All-Variants/V11.md
-  - GCP-All-Variants/V20.md
-  - GCP-All-Variants/V22.md
-  - GCP-All-Variants/V23.md
-  - GCP-All-Variants/V30.md
-  - GCP-All-Variants/V34.md
-  - GCP-All-Variants/V35.md
-  - GCP-All-Variants/V36.md
-  - GCP-All-Variants/V40.md
-  - GCP-All-Variants/V41.md
-  - GCP-All-Variants/V42.md
-  - GCP-All-Variants/V43.0.md
-  - GCP-All-Variants/V43.6.md
-  - GCP-All-Variants/V43.7.md
-  - GCP-All-Variants/V44.1.md
-  - GCP-All-Variants/V44.7.md
-  - GCP-All-Variants/V44.8.md
-  - GCP-All-Variants/V44.9b.md
-  - GCP-All-Variants/V44.9d.md
-  - GCP-All-Variants/V45.0.md
-  - GCP-All-Variants/V45.1.md
-  - GCP-All-Variants/V45.2.md
-  - GCP-All-Variants/V45.3.md
-  - GCP-All-Variants/V45.4A.md
-  - GCP-All-Variants/V45.5.md
-  - GCP-All-Variants/V45.6.md
-  - GCP-All-Variants/V46.0.md
-  - GCP-All-Variants/V46.5.md
-  - GCP-All-Variants/V47.0.md
-  - GCP-All-Variants/V47.1.md
-  - GCP-All-Variants/V47.2.md
-  - GCP-All-Variants/V48.0.md
-  - GCP-All-Variants/V49.0.md
-  - GCP-All-Variants/V49.1 Flagship Edition.md
-  - GCP-All-Variants/V50.md
-- **cli_bundle/**
-  - cli_bundle/Readme.md
-  - cli_bundle/__init__.py
-  - cli_bundle/audit_utils.py
-  - cli_bundle/full_run.py
-  - cli_bundle/gcp_cli.py
-  - cli_bundle/phase1.py
-  - cli_bundle/phase6_7.py
-  - cli_bundle/prompt_utils.py
-  - cli_bundle/requirements.txt
+- **docs/**
+  - docs/RELEASE_WORKFLOW.md
+  - docs/WORKFLOW_FIXES_SUMMARY.md
+  - docs/ci-workflow-diagnoser-runbook.md
+  - docs/dependency-review-workflow.md
+  - docs/index.md
+  - docs/roadmap.md
+  - docs/runbook.md
+- **scripts/**
+  - scripts/__init__.py
+  - scripts/fix_md_spacing.py
+  - scripts/generate_changelog.py
+  - scripts/generate_repo_toc.py
+  - scripts/generate_sbom.py
+  - scripts/make_exit_bundle.sh
+  - scripts/update_repo_structure.py
+  - scripts/validate_dependencies.py
+  - scripts/validate_precommit.sh
+  - scripts/validate_workflows.py
+- **tools/**
+  - tools/audit-workflows.sh
 - **Notebooks/**
   - Notebooks/A Notebook Readme.md
   - Notebooks/Alloy Perceptual Loss.py
@@ -292,3 +253,42 @@
     - Notebooks/Duality Unzipped Ouput/setup_duality.sh
     - Notebooks/Duality Unzipped Ouput/sim_duality.py
     - Notebooks/Duality Unzipped Ouput/sqm_duality.conf
+- **GCP-All-Variants/**
+  - GCP-All-Variants/Changelog.md
+  - GCP-All-Variants/Changelog_P2.md
+  - GCP-All-Variants/V09.md
+  - GCP-All-Variants/V11.md
+  - GCP-All-Variants/V20.md
+  - GCP-All-Variants/V22.md
+  - GCP-All-Variants/V23.md
+  - GCP-All-Variants/V30.md
+  - GCP-All-Variants/V34.md
+  - GCP-All-Variants/V35.md
+  - GCP-All-Variants/V36.md
+  - GCP-All-Variants/V40.md
+  - GCP-All-Variants/V41.md
+  - GCP-All-Variants/V42.md
+  - GCP-All-Variants/V43.0.md
+  - GCP-All-Variants/V43.6.md
+  - GCP-All-Variants/V43.7.md
+  - GCP-All-Variants/V44.1.md
+  - GCP-All-Variants/V44.7.md
+  - GCP-All-Variants/V44.8.md
+  - GCP-All-Variants/V44.9b.md
+  - GCP-All-Variants/V44.9d.md
+  - GCP-All-Variants/V45.0.md
+  - GCP-All-Variants/V45.1.md
+  - GCP-All-Variants/V45.2.md
+  - GCP-All-Variants/V45.3.md
+  - GCP-All-Variants/V45.4A.md
+  - GCP-All-Variants/V45.5.md
+  - GCP-All-Variants/V45.6.md
+  - GCP-All-Variants/V46.0.md
+  - GCP-All-Variants/V46.5.md
+  - GCP-All-Variants/V47.0.md
+  - GCP-All-Variants/V47.1.md
+  - GCP-All-Variants/V47.2.md
+  - GCP-All-Variants/V48.0.md
+  - GCP-All-Variants/V49.0.md
+  - GCP-All-Variants/V49.1 Flagship Edition.md
+  - GCP-All-Variants/V50.md
